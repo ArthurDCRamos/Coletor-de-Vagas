@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Configurações e segredos
+.env
+.env.*
+!.env.example
+
+# Relatórios gerados localmente (podem conter dados de contato)
+oportunidades_diretas_*.txt
+
+# Logs
+*.log
+
+# PyInstaller / builds futuros
+build/
+dist/
+*.spec
+
+# Sistemas e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.exe
