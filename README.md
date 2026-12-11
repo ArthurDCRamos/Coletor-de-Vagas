@@ -198,7 +198,7 @@ Abra o PowerShell ou o terminal na pasta do projeto.
 Na pasta do projeto, com o ambiente virtual ativado:
 
 ```powershell
-python coletor_vagas.py
+python Coletor_Vagas.py
 ```
 
 O script executa a coleta uma vez e cria um relatório com nome semelhante a:
@@ -213,7 +213,7 @@ Ao terminar com sucesso, o programa mostra um resumo no terminal e encerra sem a
 
 ## Configurações
 
-As opções ficam no início de `coletor_prospeccao_direta.py`, na seção `AJUSTES`.
+As opções ficam no início de `Coletor_Vagas.py`, na seção `AJUSTES`.
 
 | Constante | Padrão | Função |
 |---|---:|---|
